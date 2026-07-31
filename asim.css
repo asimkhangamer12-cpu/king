@@ -1,0 +1,54 @@
+body{
+   background-image:url(Beautiful-lady-pic-hacker-dp.jpg) ;
+   background-repeat: no-repeat;
+   background-position: center;
+background-attachment: fixed;
+   margin-top: 30px;
+   margin-bottom: 30px ;
+   margin-left: 30px ;
+   margin-right: 30px;
+   padding-right: 800px;
+   padding-top: 30px;
+   padding-bottom: 300px;
+
+}
+table{
+   border: 200px;
+   margin-top: 30px;
+   margin-left: 30px;
+   margin-right: 30px;
+   margin-bottom: 30px;
+   text-align: center;
+   color: rgb(86, 12, 205);
+   background-color: red;
+   color: rgb(171, 31, 31);
+}
+
+video{
+   width: 300px;
+   height: 500px;
+}
+img{
+   width: 300px;
+   height: 500px;
+}
+p{
+   color: rgb(4, 107, 154);
+   border-style: dashed;
+   border-width: 5px;
+   border-color: rgba(255, 255, 0, 0.618);
+ border-radius: 5px;
+ background-color: crimson;
+
+}
+h1{
+   border-style: dashed;
+   border-width: 5px;
+   background-color: aqua;
+}
+h2{
+   border-style: double;
+   border-width: 10px;
+   border-color: rgb(0, 247, 255);
+   background-color: rgba(17, 246, 242, 0.364);
+}
